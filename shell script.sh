@@ -1,6 +1,5 @@
 #!/bin/bash
 # Practice shell script
 echo " Hello Welcome to Shell Scripting "
-mkdir joinDevops
 vim shellscript
 echo {$!}
